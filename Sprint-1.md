@@ -1,8 +1,40 @@
 # Proposal
 January 13, 2025 to January 29, 2025
 
-Sprint 1 encompasses early work to better prepare us for our project proposal on January 29th. Much of it is initialization of the project, adding in early assets, and overall testing.
+Sprint 1 encompasses early work to better prepare us for our project proposal on January 29th. Much of it is initialization of the project, adding in early assets, and overall testing. Much of the documentation is also for testing purposes or is lacking for initialization reasons.
 
 ## Pull Request Log
-### #1. Initial Setup by Aden
-No comments. The initial setup for the entire project.
+### #1. Initial Setup 
+_By Aden | 1 commit_
+
+The initial setup for the entire project.
+
+### #2. Added AdenCube in samplescene 
+_By Aden | 1 commit_
+
+Testing if repo works.
+
+### #3. Adding Articy Plugin and Text mesh pro
+_By Tate | 1 commit_
+
+Contains text mesh pro and the Articy plugin, Tested by Aden
+
+Dear Dr. Scheiding,
+I am writing this commit because I am scared. Scared that it will break the project, scared that I am not a good Untiy developer, and most scared that I am being dumb and overthinking it.
+
+### #4. added player movement
+_By Tate | 1 commit_
+
+added a basic 3d movement script. Access in movement scene.
+
+Probably should not be a direct transform call, but handled by the player movement component. Oh well.
+
+Dear Dr. Scheiding,
+I chose this movement option because it is what popped up when I looked for a simple 3d movement script for Unity. We are trying to recreate the fixed camera found in PlayStation games like final fantasy, resident evil, and silent hill. Off topic: do you like sparkling water? I do. I am a big Topo Chico fan. Please let me know!
+
+With love,
+Tate
+
+Aden review: This is really neat code work. I'll make sure to build off of this.
+
+Aden comment: Tetsing comment for MDM purposes. (Documentation assignment for the course)
