@@ -37,11 +37,11 @@ Tate
 
 Aden review: This is really neat code work. I'll make sure to build off of this.
 
-Aden comment: Tetsing comment for MDM purposes. (Documentation assignment for the course)
+Aden comment: Tetsing comment for MDM purposes. (Documentation assignment for the course).
 
 ### #5. Adding Readme
 _By Aden | 2 commits_
 
 This provides a very initial description of the project for viewers while linking to a more in-depth overview in the wiki pages.
 
-Commit 2: Fixed the link to the Home wiki page
+Commit 2: Fixed the link to the Home wiki page.
