@@ -1,7 +1,7 @@
 # Lost Time
 
 ### About
-Capstone project at Georgia Institute of Technology for Computational Media majors in the Games thread. Course LMC 4710.
+This is a student capstone project at Georgia Institute of Technology for Computational Media majors in the Games thread. Course LMC 4710.
 
 ***
 
