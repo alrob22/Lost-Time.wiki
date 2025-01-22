@@ -1,9 +1,16 @@
 # Lost Time
 
+### About
+Capstone project at Georgia Institute of Technology for Computational Media majors in the Games thread. Course LMC 4710.
+
+***
+
 ### Description
 Description
 
 Using Unity version 2022.3.10f1 LTS.
+
+***
 
 ### Credits
 Aden Robertson (alrob22): Assistant Project Manager, Programmer, Environment Designer/Developer
