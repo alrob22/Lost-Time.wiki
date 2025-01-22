@@ -1,4 +1,3 @@
-# Lost Time
 ### Description
 Description
 
