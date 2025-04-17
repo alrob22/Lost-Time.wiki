@@ -7,10 +7,7 @@ _Consists the story arcs mapped out for two side characters: Melio and Eliza_
 
 
 ## Lost Time Brainstorm Document
-_Contains lengthy documentation, containing:_
-_* Character Narrative_
-_* Meeting Notes_
-_* Timeline_
+_Contains lengthy documentation, containing Character Narratives, Meeting Notes, and most MDM materials
 
 https://docs.google.com/document/d/10o1340ofSgIJbRmMI7dAUfFvLbg9nYtdWpNMx3kqjN4/edit?usp=sharing 
 
