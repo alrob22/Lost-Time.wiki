@@ -1,7 +1,7 @@
 # Proposal
 January 13, 2025 to January 29, 2025
 
-Sprint 1 encompasses early work to better prepare us for our project proposal on January 29th. Much of it is initialization of the project, adding in early assets, and overall testing. Much of the documentation is also for testing purposes or is lacking for initialization reasons.
+Our early work encompasses early work to better prepare us for our project proposal on January 29th. Much of it is initialization of the project, adding in early assets, and overall testing. Much of the documentation is also for testing purposes or is lacking for initialization reasons.
 
 # Pull Request Log
 ### #1. Initial Setup 
