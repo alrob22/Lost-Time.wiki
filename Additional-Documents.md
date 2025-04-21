@@ -14,6 +14,6 @@ https://docs.google.com/document/d/10o1340ofSgIJbRmMI7dAUfFvLbg9nYtdWpNMx3kqjN4/
 [Art Journal - Kaylah.pdf](https://github.com/user-attachments/files/19799008/Art.Journal.-.Kaylah.pdf)
 
 ## Future Expansion Statement and Unfinished Work
-_Comprises the team's thoughts on how we would like to expand this project past the course. This document also details any unfinished/broken/unpolished work that we had to leave in or remove from the game._
+_Comprises the team's thoughts on how we would like to expand this project past the course. This document also details any unfinished/broken/unpolished work that had to be left in or removed from the game._
 
 d
