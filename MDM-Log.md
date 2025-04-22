@@ -1,4 +1,4 @@
-MDM stands for "Method for Design Materialization." This is a way for us to track our progress across the semester and better understand how our designs have progressed. This is accomplished through the timeline below, separated by key dates that highlight our work, including presentations, artist statements/journals, and pull requests.
+MDM stands for "Method for Design Materialization." This is a way for us to track our progress across the project and better understand how our designs have progressed. This is accomplished through the timeline below, separated by key dates that highlight our work, including presentations, artist statements/journals, and pull requests.
 
 # Timeline
 
