@@ -1,5 +1,3 @@
-# MDM Materials
-
 ## Narrative Flowchart
 _Consists the story arcs mapped out for two side characters: Melio and Eliza_
 
@@ -15,3 +13,5 @@ _Contains lengthy documentation, containing Character Narratives, Meeting Notes,
 
 ## Future Expansion Statement and Unfinished Work
 _Comprises the team's thoughts on how we would like to expand this project past the course. This document also details any unfinished/broken/unpolished work that had to be left in or removed from the game._
+
+[LostTimeExpansion.pdf](https://github.com/user-attachments/files/19857669/LostTimeExpansion.pdf)
