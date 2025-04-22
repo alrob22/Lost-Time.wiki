@@ -99,12 +99,6 @@ _Tate | 2 commits_
 
 This would add all the things I made
 
-Commit 1: Player now has collision with npc.
-
-I am tiiiiiieeeerd
-
-Commit 2: There was a player controller that created an empty hitbox. All I did was remove that component.
-
 Aden closed this PR and commented: Closed due to merge conflicts regarding script organization and content.
 
 ### PR #10. Integration of collision
@@ -155,3 +149,45 @@ Tate approval: this looks very cool, things to think about for further implement
 * skybox
 * rotating in all directions
 * brown/yellow "fog" for distant objects
+
+### PR #16. Fixed .gitignore (missing '*')
+_Arthur | 1 commit_
+
+Added the missing * to end of the .gitignore file so it actually ignores the stuff now
+
+## Feb 12
+### PR #17. Skybox, Fog, and player shadow for overworld
+_Aden | 1 commit_
+
+Commit 1:
+I found this free Skybox asset: https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-107400. This is a good design for the overworld Skybox for multiple reasons.
+
+1. It is dynamic (the clouds move).
+2. We can adjust most settings, namely the color.
+3. We can add fog and adjust almost every aspect of it. This allows our world to rotate but not be unnatural by giving the player a lack of visibility.
+Commit 2:
+The traditional casted shadow provided by Unity did not translate well with the curved world. Because the curved world is not super smooth it looks like the player is making super long jumps with casted shadow. I made a drop shadow so the shadow stays with the player at all times.
+
+Commit 3:
+Added 2 towns and a dock, all curved so they are immediately hidden from player view to simulate some exploration.
+Dock from: https://sketchfab.com/3d-models/broken-wooden-dock-ps1-e9f17996ebde497f8841cc5f7037d6a0
+
+Tate approval: big moves, keep grinding 🤑🤑🤑
+
+Aden comment: In hindsight, I believe I may have removed the fog for testing and never put it back...
+
+### PR #18. Articy implement
+_Tate | 3 commits_
+
+* changed character display names
+* events now update character progression status
+* global variables now contain names of events
+
+Arthur approval: Expected changes to only Articy Files
+
+Tate comment: This pr enables us to easily keep track of the events tied to each character, and pull whichever event we need depending on time, choices, and relationships.
+
+### PR #19. Visible Folders
+_Aden | 1 commit_
+
+Just put a temp txt file in folders to make them visible on github. Delete the files when things actually get added
