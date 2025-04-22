@@ -45,7 +45,7 @@ I chose this movement option because it is what popped up when I looked for a si
 With love,
 Tate
 
-Aden review: This is really neat code work. I'll make sure to build off of this.
+Aden approval: This is really neat code work. I'll make sure to build off of this.
 
 Aden comment: Tetsing comment for MDM purposes. (Documentation assignment for the course).
 
@@ -66,7 +66,7 @@ I reorganized a few files and created a handful of folders we will potentially n
 
 For the town testing, I created a scene and imported some Final Fantasy 9 background images that I will use to test player movement through towns. I hope to test scene transitions, camera movement, player movement vertically, and player resizing.
 
-Tate review: Wow this is a super cool first step!!!!
+Tate approval: Wow this is a super cool first step!!!!
 
 ## Jan 24
 ### PR #7. Added character direction always forward and an interactable script
@@ -92,3 +92,54 @@ Commit 3:
 As previously referenced, this is an expanded tracking method for tracking plane numbers, so the PlayerMovement script can track what plane/area the player is currently on. This plane number will then be used to specify the camera's boundaries for that specific plane/area, which is already used for the 1st plane/area.
 
 Tate comment: I think that this will work
+
+## Jan 30
+### PR #9. CLOSED Fixed direction movement and interaction
+_Tate | 2 commits_
+
+This would add all the things I made
+
+Commit 1: Player now has collision with npc.
+
+I am tiiiiiieeeerd
+
+Commit 2: There was a player controller that created an empty hitbox. All I did was remove that component.
+
+Aden closed this PR and commented: Closed due to merge conflicts regarding script organization and content.
+
+### PR #10. Integration of collision
+_Tate | 1 commit_
+
+This is just me adding my previous branch of npc interaction and collision to the camera shifting scene. Shot.cs throws an error still
+
+no new design considerations
+
+Aden approval: Merge conflict seems to be resolved.
+
+## February 5
+### PR #11. Articy Implementation
+_Tate | 1 commit_
+
+This is adding all the Articy assets to the project. Implimiments First Eliza Scene
+
+### PR #12. Stationary Camera movement 
+_Aden | 3 commits_
+
+We decided to have the camera stationary to better emulate the style of Final Fantasy 9, which makes stationary NPCs feel stationary and not like they are shifting with the camera.
+
+Tate approval: :) :) :) :)
+
+## Feb 10
+### PR #13. Eliza Scene 2
+_Tate and Kaylah | 1 commit_
+
+This is the second scene with Eliza, Dinner with her and Melio written by Kaylah.
+
+### PR #14. Add UI
+_Kaylah | 3 commits_
+![image](https://github.com/user-attachments/assets/ee7399e0-de56-40d6-8960-fa93ac4c6cca)
+This is just an initial creation for what the dialogue box should look like. I wanted to incorporate warm colors with the tan and brown, and they will serve as complimentary colors for the pixelated text on top. I got these assetsfrom Canva, but because I don't have Premium, I had to screenshot these pngs and run them through remove.bg to make them transparent. This convoluted process made these images pixelated, so in my next rendition for these dialogue boxes, I might just make them myself on Procreate.
+
+Also, that text is just placeholder text. Tate said he wants to use the text from Final Fantasy Mystic Quest.
+
+Here is a link to the Canva: https://www.canva.com/design/DAGeEw5o5vE/OlM0ulTJMec2RrSCIYmi2g/edit?utm_content=DAGeEw5o5vE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
