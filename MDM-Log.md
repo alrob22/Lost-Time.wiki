@@ -50,7 +50,7 @@ Aden review: This is really neat code work. I'll make sure to build off of this.
 Aden comment: Tetsing comment for MDM purposes. (Documentation assignment for the course).
 
 ## Jan 23
-### [PR # 5](https://github.com/alrob22/Lost-Time/pull/5)
+### PR #5. Add Readme
 _Aden | 2 commits_
 
 This provides a very initial description of the project for viewers while linking to a more in-depth overview in the wiki pages.
