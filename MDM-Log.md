@@ -58,3 +58,37 @@ This provides a very initial description of the project for viewers while linkin
 Commit 2: Fixed the link to the Home wiki page.
 
 Tate comment: thanks for doing this aden! 😄
+
+### PR #6. Organization + Town testing
+_Aden | 1 commit_
+
+I reorganized a few files and created a handful of folders we will potentially need. Organization/specific directories create multiple, multiple merge conflicts, so I am trying to get ahead of that.
+
+For the town testing, I created a scene and imported some Final Fantasy 9 background images that I will use to test player movement through towns. I hope to test scene transitions, camera movement, player movement vertically, and player resizing.
+
+Tate review: Wow this is a super cool first step!!!!
+
+## Jan 24
+### PR #7. Added character direction always forward and an interactable script
+_Tate | 1 commit_
+
+The character now turns to the direction they are walking, and there is now a interactable rectangle that turns green if you press space around it.
+
+I am very tired right now. There was a bug with the new movement where it kept going after the button was pressed. I found the solution two hours ago. I did not realize that I had fixed it till 15 mins ago. I am happy that it works. That is all I have to say.
+
+Tate comment: also a sprint is bound to the escape key
+
+## Jan 29
+### PR #8. Town Camera Movement
+_Aden | 3 commits_
+
+Commit 1:
+We want some scenes/areas to be long/tall, so I updated our PlayerMovement script to include camera movement alongside the player's. The camera is clamped so it does not go past the boundaries of the screen, and the player remains centered if they turn back from being past the camera boundaries so that the design can remain consistent. I have also started changing these boundaries regarding what plane (scene/area) the player is on. This will be expanded in the future once I get to test it more accurately following scene/area transitions.
+
+Commit 2:
+We are going to have different planes/areas that the player will traverse within a single town, so I created a test for this. It involves trigger points and empty objects representing camera and player shots, which practically just teleports both onto the correlated empty object when the player collides with the correlated trigger point.
+
+Commit 3:
+As previously referenced, this is an expanded tracking method for tracking plane numbers, so the PlayerMovement script can track what plane/area the player is currently on. This plane number will then be used to specify the camera's boundaries for that specific plane/area, which is already used for the 1st plane/area.
+
+Tate comment: I think that this will work
