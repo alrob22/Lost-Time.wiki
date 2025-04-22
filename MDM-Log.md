@@ -205,3 +205,24 @@ _Kaylah | 3 commits_
 I really like Gibson's character. He's big, expressive, and looks different than the rest. It was fun making his expressions, because he is a naturally compassionate character, as he shows his care through his sister, Ebony, and the boy, Melio, two characters that look up to him.
 
 Creating his character helped me understand how his narrative will flow, and seeing his kind eyes and big laugh shows what kind of person he is.
+
+## Feb 17
+### PR #22. Overworld Additions
+_Aden | 6 commits_
+
+Commit 1:
+Making the overworld a lot nicer. I am not done yet though. All textures are very ps1-esque to give a ps1 feeling for the whole overworld. The ocean and river also use a video player material to animate the water, giving some cool dynamic visuals.
+
+Commit 2:
+I added a forest and waterfall to the overworld among some smaller things and updates. All of this was added to give the world a stronger environment for the player to latch onto. Every fantasy world needs a forest of course, and the waterfall gives the second town some dynamic imagery.
+
+The forest has a long forest wall to block off the northmost boundary. This wall uses Ocarina of Time wall boundary textures. I added an entrance and stairs down to the dock, all with ps1 style textures. Finally, the waterfall and new river uses the same ps1-esque flowing water material. All of these were used to give our game an old ps1/n64 feeling.
+
+(The other 4 commits were just logistical work/fixes)
+
+## Feb 19
+### PR #23. renaming stuff again
+_Tate | 1 commit_
+
+* Character tech names are now their first name
+* neutral typo fixed i think
