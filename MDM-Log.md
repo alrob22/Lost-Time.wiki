@@ -1,20 +1,24 @@
 MDM stands for "Method for Design Materialization." This is a way for us to track our progress across the project and better understand how our designs have progressed. This is accomplished through the timeline below, separated by key dates that highlight our work, including presentations, artist statements/journals, and pull requests.
 
+All dates are within the year 2025.
+
 # Timeline
 
-## January 13, 2025 to January 29, 2025
+## January 13 to January 29
 ### Proposal
 
 Our early work encompasses work to better prepare us for our project proposal on January 29th. Much of it is initialization of the project, adding in early assets, and overall testing. Much of the documentation is also for testing purposes or is lacking for initialization reasons.
 
 [Proposal Presentation](https://github.com/user-attachments/files/19857830/Proposal.pdf)
 
-## #1. Initial Setup 
-_By Aden | 1 commit_
+## Jan 16
+### Pull Request #1. Initial Setup 
+_Aden | 1 commit_
 
 The initial setup for the entire project.
 
-## #2. Added AdenCube in samplescene 
+## 
+### PR #2. Added AdenCube in samplescene 
 _By Aden | 1 commit_
 
 Testing if repo works.
