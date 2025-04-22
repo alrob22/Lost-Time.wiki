@@ -14,7 +14,7 @@ The gameplay revolves around the player traversing through both a 3D overworld a
 
 ***
 
-### Credits
+# Credits
 Tate Johnson (tateJohnson): Project Lead/Manager, Programmer, Writer
 
 Aden Robertson (alrob22): Project Coordinator, Programmer, Environment Designer/Developer
