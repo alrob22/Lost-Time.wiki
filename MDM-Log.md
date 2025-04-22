@@ -191,3 +191,17 @@ Tate comment: This pr enables us to easily keep track of the events tied to each
 _Aden | 1 commit_
 
 Just put a temp txt file in folders to make them visible on github. Delete the files when things actually get added
+
+### PR #20. Add art
+_Kaylah | 4 commits_
+
+"After sketching out the characters, their names kind of just came to me. I mainly used Pinterest for ideas on their costumes, to better understand what kind of clothes they would be wearing in the medieval times. For Eliza, I copied and pasted her character next to each other to make another version of herself with a different facial expression. In the future, I want to try working on the exact same base model, without duplicating and moving, and utilize layers to toggle on and off different expressions on the same model. This will certainly help eliminate the need of having to change every model individually if there is something I want to change about her, because I will instead have only one model to work with. Also, this will help the model remain in the same position of its frame."
+
+--> notes taken from art journal, 1/23/25
+
+### PR #21. Add Gibson Piers' Character Expressions
+_Kaylah | 3 commits_
+
+I really like Gibson's character. He's big, expressive, and looks different than the rest. It was fun making his expressions, because he is a naturally compassionate character, as he shows his care through his sister, Ebony, and the boy, Melio, two characters that look up to him.
+
+Creating his character helped me understand how his narrative will flow, and seeing his kind eyes and big laugh shows what kind of person he is.
