@@ -143,3 +143,15 @@ This is just an initial creation for what the dialogue box should look like. I w
 Also, that text is just placeholder text. Tate said he wants to use the text from Final Fantasy Mystic Quest.
 
 Here is a link to the Canva: https://www.canva.com/design/DAGeEw5o5vE/OlM0ulTJMec2RrSCIYmi2g/edit?utm_content=DAGeEw5o5vE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+### PR #15. Added initial overworld
+_Aden | 1 commit_
+
+We wanted a curved world that hides locales from the player, nudging them to explore the overworld. I found this shader that mimics Animal Crossing's curved world and used it for our overworld: https://alastaira.wordpress.com/2013/10/25/animal-crossing-curved-world-shader/
+
+The shader curves anything that is attached to it along the camera. I also updated player controls specifically for the overworld and made them feel like Final Fantasy 9 tank controls to simulate that game's traversal.
+
+Tate approval: this looks very cool, things to think about for further implementation:
+* skybox
+* rotating in all directions
+* brown/yellow "fog" for distant objects
