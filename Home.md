@@ -19,8 +19,8 @@ Tate Johnson (tateJohnson): Project Lead/Manager, Programmer, Writer
 
 Aden Robertson (alrob22): Project Coordinator, Programmer, Environment Designer/Developer
 
-Arthur Clay Odom (ArthurClayKingOfTheBritons): Programmer
+Arthur Odom (ArthurClayKingOfTheBritons): Programmer
 
-Neha Shirish Shanbhag (neha0223): 3D/Background Artist
+Neha Shanbhag (neha0223): 3D/Background Artist
 
 Kaylah Townsend (Ktown1740): 2D/Character Artist, Writer
