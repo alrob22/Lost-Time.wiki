@@ -174,7 +174,7 @@ Dock from: https://sketchfab.com/3d-models/broken-wooden-dock-ps1-e9f17996ebde49
 
 Tate approval: big moves, keep grinding 🤑🤑🤑
 
-Aden comment: In hindsight, I believe I may have removed the fog for testing and never put it back...
+Aden note while logging this: In hindsight, I believe I may have removed the fog for testing and never put it back...
 
 ### PR #18. Articy implement
 _Tate | 3 commits_
@@ -277,3 +277,52 @@ The clock system is all determined by the new GameManager script. This script ha
 This is a foundational commit. I am sure much of this will improve over time.
 
 Arthur approval: GameManager.cs will need a pause/unpause functionality, but I can add that in very easily. You might want to rename Melio's character file, because he will presumably have a non-overworld representation.
+
+### PR #29. Add character expressions for Melio, Irwin, and Ebony
+_Kaylah | 12 commits_
+
+This PR contains the character Expressions for 3 characters.
+
+For Irwin, I wanted his expressions to be as muted as possible. After all, he is a quiet person, a man of few words. So, his character expressions only range from shifting eye position, and slight movement from the corner of his lips. I gave him 2 neutral expressions, with an open and closed mouth, because I wanted some variation in that. After all, I didn't know if it would look weird if his mouth was closed the entire time, since he uses his neutral expression a lot, so I created neutral 2, so he can switch between the two.
+
+For Melio, he is just a child, so his expressions are way more expressive. He is a naturally joyful person, so he gets excited easily and everything fascinates him. His neutral is a resting face of curiosity, and he his special facial expressions are embarrassment and devious, showing more qualities of a child who can be easily embarrassed and mischievous.
+
+For Ebony, she is also a young character, at the age of 19, so she is slightly mature, but she also has devious as one of her expressions. I just realized that two of her expressions have an error, so I will need to fix that before this PR gets merged.
+
+For now, I commit my changes and make my PR through GitHub, because I do not have the repo locally on my computer (since my main focus is narrative and 2D design). So, when it comes to creating new folders on gitHub, I have to create a new file too, so I will work on deleting those extra files too before this PR gets merged.
+
+Arthur approval: Added art files, no code conflicts
+
+## April 7
+### PR #33. Basic framework of Eliza's narritve has been put out on articy.
+_Tate | 1 commit_
+
+Changes: instead of selecting scene by friendliness, now the Technical name of what scene should be played is stored under the character by CutsceneInformation.NextScene
+
+this probably is still full of holes, specifically around the party scene (quest 4), but I will be fixing that soon.
+
+These scenes are now added:
+* Eliza Hub
+* Eliza 3.1
+* Eliza 3.2
+* Eliza 4
+* Eliza 4.5
+* Eliza 5
+The main thing that I had to figure out was making it so that the quest dialogue would only play once, then go back to the hub (default) text. this was really annoying, but I found out that I could just make it link to the hub unless it hadnt been played yet. I think that it works but I still need to refine this for when other characters have dialogue tied to another characters quest. custom events could be overwritten if this is done wrong.
+
+Aden note while logging this: I HAVE NO IDEA WHERE PRs 30–32 WENT HAHAHA. Like genuinely there is no trace of them. They were most likely deleted instead of closed for whatever the reason was.
+
+## April 14
+### PR #34. Fuzzification 
+_Arthur | 5 commits_
+
+Added a fuzzification system, with an initial time fuzzification class as an example. This will allow us to deal avoid dealing in hard values where it might be jarring for the player.
+
+### PR #35. Added initial Start scene + NPC models
+_Aden | 1 commit_
+
+The initial start scene is just so we can start finalizing the build index to help with NPC schedules
+
+Arthur approval: Nice work changing Melio's script to reflect the updates
+
+## April 15
