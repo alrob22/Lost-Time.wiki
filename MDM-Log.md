@@ -312,7 +312,7 @@ The main thing that I had to figure out was making it so that the quest dialogue
 
 Aden note while logging this: I HAVE NO IDEA WHERE PRs 30–32 WENT HAHAHA. Like genuinely there is no trace of them. They were most likely deleted instead of closed for whatever the reason was.
 
-## April 14
+## Apr 14
 ### PR #34. Fuzzification 
 _Arthur | 5 commits_
 
@@ -325,4 +325,4 @@ The initial start scene is just so we can start finalizing the build index to he
 
 Arthur approval: Nice work changing Melio's script to reflect the updates
 
-## April 15
+## Apr 15
