@@ -8,9 +8,6 @@ Contains lengthy documentation, including Character Narratives, Meeting Notes, a
 
 [Lost Time Brainstorm_Planning.pdf](https://github.com/user-attachments/files/19837953/Lost.Time.Brainstorm_Planning.pdf)
 
-# 1/23/25 Art Journal
-[Art Journal - Kaylah.pdf](https://github.com/user-attachments/files/19799008/Art.Journal.-.Kaylah.pdf)
-
 # Future Expansion Statement and Unfinished Work
 Comprises the team's thoughts on how we would like to expand this project past the course. This document also details any unfinished/broken/unpolished work that had to be left in or removed from the game.
 
