@@ -318,11 +318,87 @@ _Arthur | 5 commits_
 
 Added a fuzzification system, with an initial time fuzzification class as an example. This will allow us to deal avoid dealing in hard values where it might be jarring for the player.
 
-### PR #35. Added initial Start scene + NPC models
+### PR #35. Town interaction final
+_Aden | 2 commits_
+
+I now have townA all connected through loading new scenes.
+
+Using Neha's Blender renders (2D images of a 3D environment), I connected the town to a central hub, which has all 4 houses surrounding a well and is zoomed out a bit. The player traverses through the hub across all 4 directions (up, down, left, right) since it is a zoomed out, large area. As the player walks to the individual houses, they collide with the object that transitions them to the scene with the individual house. There is a baker, tavern, barn, and blacksmith, all chosen and designed to give off a medieval feeling. The player only moves left to right within these scenes, as it is just a close up on the individual house. The static camera that follows the player and stops moving when the player reaches the far end are all designs taken from Final Fantasy 9, since that is our main source of reference.
+
+Arthur approval: Looks good
+
+### PR #36. Integrate fuzzifier
+_Arthur | 6 commits_
+
+Added a time handler to GameManager which holds the a fuzzifier instance, & is used to check schedules.
+
+### PR #37. Added initial Start scene + NPC models
 _Aden | 1 commit_
 
 The initial start scene is just so we can start finalizing the build index to help with NPC schedules
 
+The NPC models were taken from this pack: https://sketchfab.com/3d-models/low-poly-characters-aee6cd7563ee48c88468878386f253a5 . We elected to use temporary models since none of us had the time (or experience) to make custom models, so yes these models barely resemble their 2D art counterparts. In our big brainstorming dock under Character Narratives (editor note: located under Additional Documents in the Wiki), we have the counterparts with their models beside themselves. (Aden editor note: many of them are reflected in the game, but there are still some bugs so Sybil and the farmer do not have their 2D art in game.) We decided to match skin tone instead of looks just for the sake of maintaining race. At this point, they are not integrated just yet
+
 Arthur approval: Nice work changing Melio's script to reflect the updates
 
 ## Apr 15
+### PR #38. Added NPC and player models to town A
+_Aden | 3 commits_
+
+Commit 1:
+Finally getting rid of the temporary or nonexistent models. I mean, they are not perfect per se (the models do not match the NPC looks really and the player moves around on his butt), but they are free models so it is better than nothing. We tried to have them at least look somewhat similar to their profiles. Kaylah found the models: https://sketchfab.com/3d-models/low-poly-characters-aee6cd7563ee48c88468878386f253a5
+
+Commit 2:
+We added some background music, one audio track for the title + overworld and one for all of the town scenes. Audio blends between scenes (does not restart) when the scenes share the same audio clip to keep everything consistent. The start and overworld share an audio clip to provide a nice transition, and all of the town scenes share the same audio clip to give off a classic PS1 era town vibe. Kaylah found the audio. The start screen just has a "start" button for now so the audio and GameManager has a beginning scene to start their processes from. It will get updated later
+
+Commit 3:
+Using the FF9 style we used in our proposal. Looks nice and hopefully everything scales correctly, but this game is meant to be played in 4:3 to simulate the games of the late 90s, so everything was primarily designed for that. (Aden editor note: we decided to build the game with standard Unity screen settings because some of our UI messed up in a 4:3 ratio.)
+
+Arthur approval: Knocking it out man. Well done.
+
+## Apr 16
+### PR #39. Gate scene
+_Aden | 2 commits_
+
+* Added gate scene to buffer between overworld and town hub. This is where the guard will be. The gate is also displayed in the overworld for the town and closed, while the gate scene itself shows the gate open, inviting the player in (which is how the player enters the town, by colliding with the gate image)
+* Moved back town A in the overworld and added the gate image. A 3d model would have looked better but unfortunately that was just not in the cards. Textures would have to be redone mainly. I tried to hide it between some trees so maybe it does not look terrible
+* Made the TimeText not destroy on load so we have a clock in every scene. Hopefully this works
+
+Arthur approval: Looks clean!
+
+## Apr 21
+### PR #40. Party scene
+_Tate | 2 commits_
+
+Adds flavor text for every appearing NPC + party invitation quest
+
+I think I found a workaround for the too many cut scenes problem. I make every quest dialogue only appear in the hub itself as a dialogue option that only appears while a quest is active. This could balloon the size of the hub scene if there are like 6 quest for that character, but it works and the quest wont even be in the game anyway so whatever. I am very tired I stayed up all night to make something that will never be seen. This is kinda like Sisyphus if you think about it.
+
+### PR #41. Integrating dialogue
+_Arthur and Aden | 12 commits_
+
+The player can now interact with each character within Town A. There are still some art assets that are messed up, but at least the base functionality is there
+
+Arthur approval: should work great
+
+### PR #42. Fix input
+_Arthur | 2 commits_
+
+Fixed being able to move around during dialogue, the player character falling over, etc.
+
+Aden comment: This is some really good polish. Any bugs like this immediately take the player out of the experience, so any we can squash will result in better design
+
+### PR #43. Fix input
+_Arthur | 2 commits_
+
+Renamed character portraits
+
+Tate approval: thank you so much
+
+## Apr 22
+### PR #44. Adding build of game
+_Aden 1 commit_
+
+This simply adds the zipped build file to the repository. It also adjusts the build settings to revert back to standard Unity build settings since the 4:3 aspect ratio messed up some of our UI.
+
+Arthur added a release of the game [here](https://github.com/alrob22/Lost-Time/releases/tag/ClassFinalDemo). This contains our source code and build in respective zip files, highlighting the finished build of the project at the end of the semester we set out to complete it in!
