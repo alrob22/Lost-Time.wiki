@@ -23,6 +23,12 @@ _Aden | 1 commit_
 
 Testing if repo works.
 
+### Town A Sketches and Inspo
+
+Brainstorming layout of Town A as a whole. Taking inspiration from Italian coastal towns, like Luca! Sketch includes unlabeled buildings for rough visual of layout and vibe of town. Edits need to include filling up open space, adding street vendors. 
+
+[Sketches]
+
 ## Jan 22
 ### PR #3. Adding Articy Plugin and Text mesh pro
 _Tate | 1 commit_
