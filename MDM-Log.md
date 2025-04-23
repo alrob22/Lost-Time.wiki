@@ -59,6 +59,9 @@ Commit 2: Fixed the link to the Home wiki page.
 
 Tate comment: thanks for doing this aden! 😄
 
+Kaylah's art journal on this day:
+[Art.Journal.-.Kaylah.pdf](https://github.com/user-attachments/files/19859433/Art.Journal.-.Kaylah.pdf)
+
 ### PR #6. Organization + Town testing
 _Aden | 1 commit_
 
