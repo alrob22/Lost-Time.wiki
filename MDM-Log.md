@@ -411,3 +411,6 @@ _Aden 1 commit_
 This simply adds the zipped build file to the repository. It also adjusts the build settings to revert back to standard Unity build settings since the 4:3 aspect ratio messed up some of our UI.
 
 Arthur added a release of the game [here](https://github.com/alrob22/Lost-Time/releases/tag/ClassFinalDemo). This contains our source code and build in respective zip files, highlighting the finished build of the project at the end of the semester we set out to complete it in!
+
+### Submission
+April 22 marks the submission of our game for our course! The Pull Requests above hopefully give a comprehensive view of how this project progressed. While we ended up under scope with a lot of ideas cut, we ended up with an expansive overworld that leads into a town with 6 separate scenes, 5 of which include interactive dialogue between the player and different NPCs. For a more comprehensive breakdown of what we left out as well as what we would include if we pursue this project further, please view the Future Expansion Statement under Additional Documents! 
