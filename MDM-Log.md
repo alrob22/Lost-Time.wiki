@@ -148,6 +148,22 @@ no new design considerations
 
 Aden approval: Merge conflict seems to be resolved.
 
+## January 31
+### Notes on Characters
+_Neha_
+
+Attempted to model a low-poly FF9-ish character using Tate’s draft. I’m not very good at model’s people or rigging, so we may want to outsource to online assets. Have to double check if online asset materials can be customized to fit character skin tones.
+
+[Notes](https://github.com/user-attachments/assets/b6af9831-2b2e-4a0f-b510-50e2d50d557f)
+
+## February 3
+### Town A Redesign and Asset Selection
+_Neha_
+
+Used previous references and notes to construct an improved Town A sketch, need to replace silo with tavern instead. Bakery must be 2 stories. Brainstorming assets that could be used and then personalized in Blender using new textures/materials.
+
+[Sketches](https://github.com/user-attachments/assets/50bf95cd-1ea4-4aa0-8397-fddeb925f27e)
+
 ## February 5
 ### PR #11. Articy Implementation
 _Tate | 1 commit_
@@ -261,6 +277,13 @@ The forest has a long forest wall to block off the northmost boundary. This wall
 Our first check in presentation, highlighting what we have done so far: 
 [Check In 1.pdf](https://github.com/user-attachments/files/19859452/Check.In.1.pdf)
 
+### Initial Renders and Camera Angles
+_Neha_
+
+Created a noise texture for ground and used a particle system for grass patches. Started importing selected assets that would fit the town. Attempted initial render of bakery placeholder and messed around with editing in Photoshop to be cohesive with low-poly, pixelated art in FF9. May want to keep initial renders without pixelation.
+
+[Sketches](https://github.com/user-attachments/assets/e4e230ba-5329-4fa9-a114-ceed29f1f216)
+
 ## Feb 19
 ### PR #23. renaming stuff again
 _Tate | 1 commit_
@@ -297,6 +320,21 @@ Based on some of Kaylah's visualizations, the dialogue box will automatically di
 Keeping the UI out of the way of the action is critical in any game. I figured it would be much quicker & easier for the team to have it move, than to have framing be a consideration for every single level implementation in the future.
 
 Tate approval: thank you so much for the hard work!
+
+### Building Renders
+_Neha_
+
+Initial renders done for bakery and blacksmith, need to fill up the background with more foliage and texture paint the ground. Used focus technique on main camera to blur background slightly, looks more cinematic. Need to edit textures on buildings to make them more cohesive.
+
+[Images](https://github.com/user-attachments/assets/fb23846f-ffcb-4981-b5b0-02d6019f87ec)
+
+## Mar 11
+### Creating Textures
+_Neha_
+
+Searching for more online assets and creating texture images to replace with. Needed to UV unwrap models in Blender and create new materials with chosen textures to keep consistent.
+
+[Images](https://github.com/user-attachments/assets/fb2db75c-2422-478a-8c12-abdb64f506ec)
 
 ## Mar 12
 ### PR #27. Added props to forest hideaway
@@ -337,6 +375,14 @@ Arthur approval: Added art files, no code conflicts
 Our second check in presentation, highlighting what we have done since the last check in presentation: 
 [Check In 2.pdf](https://github.com/user-attachments/files/19859463/Check.In.2.pdf)
 
+## March 31
+### Final Renders
+_Neha_
+
+Almost finalized renders, need to fill up the background again with trees (computer being buggy due to abundance of tree assets). Lower camera angle tested out, might need more ground space for characters to move. Texture painted ground to add depth and needed to add more hills in grass to prevent skybox from showing up near the ground.
+
+[Images](https://github.com/user-attachments/assets/da9ace14-ce98-4ef0-ab48-5e3546459250)
+
 ## April 7
 ### PR #33. Basic framework of Eliza's narritve has been put out on articy.
 _Tate | 1 commit_
@@ -355,6 +401,14 @@ These scenes are now added:
 The main thing that I had to figure out was making it so that the quest dialogue would only play once, then go back to the hub (default) text. this was really annoying, but I found out that I could just make it link to the hub unless it hadnt been played yet. I think that it works but I still need to refine this for when other characters have dialogue tied to another characters quest. custom events could be overwritten if this is done wrong.
 
 Aden note while logging this: I HAVE NO IDEA WHERE PRs 30–32 WENT HAHAHA. Like genuinely there is no trace of them. They were most likely deleted instead of closed for whatever the reason was.
+
+## April 9
+### Town A Overhead
+_Neha_
+
+Testing out angles for top down view render of Town A. Need to edit corners in Photoshop possibly to get rid of peeking skybox.
+
+[Images](https://github.com/user-attachments/assets/95becf0a-4587-4c9a-b616-db52568de2f4)
 
 ## Apr 14
 ### PR #34. Fuzzification 
@@ -401,6 +455,13 @@ Using the FF9 style we used in our proposal. Looks nice and hopefully everything
 Arthur approval: Knocking it out man. Well done.
 
 ## Apr 16
+### Gate Render
+_Neha_
+
+Created a gate for the entrance of the town to connect to the overworld. Edited textures to keep cohesive with the rest of town. Tested multiple looks with open and closed doors by rotating parts of the model doors. Added more foliage to create a realistic barrier between the outside and inside of town.
+
+[Images](https://github.com/user-attachments/assets/52a1df66-0a62-4e93-9921-640847c580fa)
+
 ### PR #39. Gate scene
 _Aden | 2 commits_
 
