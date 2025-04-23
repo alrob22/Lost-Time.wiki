@@ -24,10 +24,11 @@ _Aden | 1 commit_
 Testing if repo works.
 
 ### Town A Sketches and Inspo
+_Neha_
 
 Brainstorming layout of Town A as a whole. Taking inspiration from Italian coastal towns, like Luca! Sketch includes unlabeled buildings for rough visual of layout and vibe of town. Edits need to include filling up open space, adding street vendors. 
 
-[Sketches]
+[Sketches](https://github.com/user-attachments/assets/ee85af65-1489-4513-afe2-2c075cf10f4f)
 
 ## Jan 22
 ### PR #3. Adding Articy Plugin and Text mesh pro
@@ -76,6 +77,34 @@ I reorganized a few files and created a handful of folders we will potentially n
 For the town testing, I created a scene and imported some Final Fantasy 9 background images that I will use to test player movement through towns. I hope to test scene transitions, camera movement, player movement vertically, and player resizing.
 
 Tate approval: Wow this is a super cool first step!!!!
+
+### Town A Exteriors/Interiors
+_Neha_
+
+Editing layout of Town A again, plus perfect inspiration photos from FF9, re-rendered versions. Sketch includes notes on characters that will need to be included in Town A and their subsequent structures.
+
+Characters:
+* Baker
+* Blacksmith
+* Farmer
+
+Buildings:
+* Bakery
+* Forge
+* Farm (edge of town)
+* Tavern
+* Common Place
+
+Interior Structures Needed:
+* Bakery 
+   * Main bakery, bed, table, chairs
+* Blacksmith
+   * Table, furnace
+* Tavern
+   * Tables, open space
+
+[Sketches](https://github.com/user-attachments/assets/bb4ccbdd-d2b6-41f4-bb8b-38494fcf36f4)
+
 
 ## Jan 24
 ### PR #7. Added character direction always forward and an interactable script
