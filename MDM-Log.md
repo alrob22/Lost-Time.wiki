@@ -223,6 +223,9 @@ The forest has a long forest wall to block off the northmost boundary. This wall
 
 (The other 4 commits were just logistical work/fixes)
 
+Our first check in presentation, highlighting what we have done so far: 
+[Check In 1.pdf](https://github.com/user-attachments/files/19859452/Check.In.1.pdf)
+
 ## Feb 19
 ### PR #23. renaming stuff again
 _Tate | 1 commit_
@@ -295,6 +298,9 @@ For Ebony, she is also a young character, at the age of 19, so she is slightly m
 For now, I commit my changes and make my PR through GitHub, because I do not have the repo locally on my computer (since my main focus is narrative and 2D design). So, when it comes to creating new folders on gitHub, I have to create a new file too, so I will work on deleting those extra files too before this PR gets merged.
 
 Arthur approval: Added art files, no code conflicts
+
+Our second check in presentation, highlighting what we have done since the last check in presentation: 
+[Check In 2.pdf](https://github.com/user-attachments/files/19859463/Check.In.2.pdf)
 
 ## April 7
 ### PR #33. Basic framework of Eliza's narritve has been put out on articy.
